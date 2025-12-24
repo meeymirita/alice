@@ -66,6 +66,7 @@ class TaskController extends Controller
 
     /**
      * Обновление задачи
+     * Можно вынести в сервис но тут будет это избыточно
      * PUT /tasks/{id}
      */
     public function update(UpdateRequest $request, string $id)
@@ -91,6 +92,7 @@ class TaskController extends Controller
 
     /**
      * Удаление задачи
+     * Можно вынести в сервис но тут будет это избыточно
      * DELETE /tasks/{id}
      */
     public function destroy(string $id)
