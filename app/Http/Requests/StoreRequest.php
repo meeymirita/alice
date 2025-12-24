@@ -25,7 +25,7 @@ class StoreRequest extends FormRequest
         return [
             'title' => 'required|string|max:255',
             'description' => 'required|string|max:255',
-            'status' => ['required', new (TaskStatus::class)],
+            'status' => 'required|string',
         ];
     }
 
